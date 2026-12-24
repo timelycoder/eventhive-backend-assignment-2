@@ -1,0 +1,11 @@
+export interface CreateEventInput {
+  title: string;
+  description: string;
+  category: string;
+  date: string;
+  location: string;
+  total_seats: number;
+  price: number;
+}
+
+export type UpdateEventInput = Partial<CreateEventInput>;

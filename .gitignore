@@ -1,0 +1,26 @@
+# Dependency directories (প্যাকেজ ফোল্ডার)
+node_modules/
+.pnpm-store/
+
+# Environment variables (গোপন পাসওয়ার্ড ও API কী)
+.env
+.env.local
+.env.*.local
+
+# Build & TypeScript output (কম্পাইল করা জাভাস্ক্রিপ্ট ফাইল)
+dist/
+build/
+*.tsbuildinfo
+
+# Logs & Cache (লগ এবং ক্যাশ ফাইল)
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+.cache/
+
+# OS & Editor files (সিস্টেম ও এডিটর ফাইল)
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
