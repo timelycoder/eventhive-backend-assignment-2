@@ -1,14 +1,14 @@
 import express, { Application } from "express";
-const app: Application = express();
 import cors from "cors";
 import { errorHandler, notFoundHandler } from "./middlewares/error.middleware";
 
 import authRouter from "./modules/auth/auth.routes";
-
 import eventRouter from "./modules/event/event.routes";
 import bookingRouter from "./modules/booking/booking.routes";
 
-app.use(cors({ origin: "http://localhost:3000" }));
+const app: Application = express();
+
+app.use(cors());
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 

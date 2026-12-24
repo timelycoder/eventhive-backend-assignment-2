@@ -1,24 +1,16 @@
 {
   "name": "eventhive-backend-assignment-2",
   "version": "1.0.0",
-  "main": "dist/server.cjs",
+  "main": "dist/server.js",
   "scripts": {
     "dev": "tsx watch ./src/server.ts",
     "build": "tsup",
     "typecheck": "tsc --noEmit",
-    "start": "node dist/server.cjs"
+    "start": "node dist/server.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "devEngines": {
-    "packageManager": {
-      "name": "pnpm",
-      "version": "12.30.1",
-      "onFail": "download"
-    }
-  },
-  "packageManager": "pnpm@12.30.1",
   "type": "module",
   "dependencies": {
     "bcrypt": "^6.0.0",
